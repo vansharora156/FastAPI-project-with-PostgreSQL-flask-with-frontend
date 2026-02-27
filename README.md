@@ -58,8 +58,8 @@ Ensure you have the following installed:
 
 **1. Clone the repository**
 ```bash
-git clone https://github.com/your-username/lms-student-management.git
-cd lms-student-management
+git clone https://github.com/vansharora156/FastAPI-project-with-PostgreSQL-flask-with-frontend.git
+cd FastAPI-project-with-PostgreSQL-flask-with-frontend
 ```
 
 **2. Configure the Database**  
